@@ -31,17 +31,17 @@ Le firmware se trouve dans `firmware/src/src.ino`. Pour le compiler, installer A
 
 ## Cartes
 
-### Grenoble
-
-`maps/map.bin` est la carte hors ligne locale, couvrant environ 65 × 65 km autour de Grenoble. Les données utilisées par l’application et le firmware sont également dans `app/assets/map.bin` et `firmware/src/map_data.h`.
-
-Le script `maps/build_grenoble_map.mjs` permet de la recréer à partir d’un extrait PBF Rhône-Alpes de [BBBike](https://download.bbbike.org/osm/). L’extrait PBF n’est pas inclus dans le dépôt.
-
 ### France métropolitaine
 
 `maps/france_cycleways_2026-12-01.geojson.gz` est l’export national des aménagements cyclables issus d’OpenStreetMap, publié par Geovelo sur [transport.data.gouv.fr](https://transport.data.gouv.fr/datasets/amenagements-cyclables-france-metropolitaine/). Il est compressé pour faciliter son stockage et son envoi sur GitHub. Pour l’ouvrir dans un logiciel cartographique, décompresser le fichier puis importer le GeoJSON. Le fichier fait environ 41 Mo compressé.
 
 Cette base est indépendante du format de carte `map.bin` utilisé par l’écran du vélo.
+
+### Grenoble
+
+`maps/map.bin` est la carte hors ligne locale, couvrant environ 65 × 65 km autour de Grenoble. Les données utilisées par l’application et le firmware sont également dans `app/assets/map.bin` et `firmware/src/map_data.h`.
+
+Le script `maps/build_grenoble_map.mjs` permet de la recréer à partir d’un extrait PBF Rhône-Alpes de [BBBike](https://download.bbbike.org/osm/). L’extrait PBF n’est pas inclus dans le dépôt.
 
 ## Organisation des dossiers
 
